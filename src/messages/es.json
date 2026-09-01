@@ -227,5 +227,79 @@
   "ariaLabel": "Chatea con nosotros por WhatsApp",
   "tooltip": "¡Escríbenos!",
   "prefilledMessage": "¡Hola! Estoy interesado en una cotización de pisos."
+},"whyUs": {
+  "title": "Por Qué los Propietarios Eligen Suarez Discount Flooring",
+  "points": {
+    "transparentPricing": {
+      "title": "Sin Cargos Ocultos",
+      "description": "Presupuestos claros y por adelantado antes de comenzar cualquier trabajo."
+    },
+    "fastTurnaround": {
+      "title": "Instalación Eficiente",
+      "description": "La mayoría de los trabajos se completan en 1–2 días."
+    },
+    "experiencedCraftsmen": {
+      "title": "Instaladores Expertos",
+      "description": "Décadas de experiencia práctica combinada."
+    },
+    "cleanWorksite": {
+      "title": "Limpio y Respetuoso",
+      "description": "Tratamos tu hogar con cuidado y no dejamos desorden."
+    }
+  }
+},
+"process": {
+  "eyebrow": "Cómo Funciona",
+  "sectionTitle": "3 Pasos Simples Hacia tus Nuevos Pisos",
+  "steps": [
+    {
+      "number": "1",
+      "title": "Solicita tu Estimado Gratis",
+      "description": "Completa el formulario o llámanos directamente."
+    },
+    {
+      "number": "2",
+      "title": "Consulta a Domicilio",
+      "description": "Medimos tu espacio y te ayudamos a elegir los mejores materiales."
+    },
+    {
+      "number": "3",
+      "title": "Instalación Experta",
+      "description": "Instalación profesional, limpia y rápida hecha para durar."
+    }
+  ]
+},
+"serviceArea": {
+  "eyebrow": "Cobertura Local",
+  "title": "Áreas que Atendemos",
+  "subtitle": "Brindando servicios de pisos de alta calidad en [Ciudad/Región] y áreas circundantes.",
+  "citiesList": ["Ciudad 1", "Ciudad 2", "Ciudad 3", "Nombre del Condado"]
+},
+"faq": {
+  "eyebrow": "Dudas Frecuentes",
+  "sectionTitle": "Preguntas Frecuentes",
+  "items": [
+    {
+      "question": "¿Necesito comprar los materiales yo mismo?",
+      "answer": "Podemos conseguir los materiales por ti a precios de descuento, o instalar los que ya hayas comprado."
+    },
+    {
+      "question": "¿Cuánto tiempo toma la instalación normalmente?",
+      "answer": "La mayoría de los proyectos residenciales se completan en 1 a 2 días, dependiendo de los pies cuadrados."
+    },
+    {
+      "question": "¿Los estimados son realmente gratis?",
+      "answer": "Sí, 100% gratis y sin ninguna obligación de contratar."
+    },
+    {
+      "question": "¿Ustedes mueven muebles o retiran el piso viejo?",
+      "answer": "Sí, nos encargamos de la remoción del piso antiguo, su disposición y el movimiento de muebles si lo solicitas."
+    }
+  ]
+},
+"trustBadges": {
+  "familyOwned": "Negocio Local y Familiar",
+  "warranty": "Satisfacción y Calidad Garantizadas",
+  "freeMeasurement": "Medición Gratuita a Domicilio"
 }
 }

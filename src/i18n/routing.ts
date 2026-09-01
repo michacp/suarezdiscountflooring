@@ -3,5 +3,6 @@ import { defineRouting } from 'next-intl/routing';
 export const routing = defineRouting({
     locales: ['en', 'es'],
     defaultLocale: 'en',
-    localePrefix: 'as-needed', // "en" no lleva prefijo, "es" sí (/es/galery)
+    localePrefix: 'as-needed',
+    localeDetection: false, // 👈 ignora el navegador, siempre arranca en defaultLocale
 });

@@ -227,5 +227,56 @@
   "ariaLabel": "Chat with us on WhatsApp",
   "tooltip": "Chat with us!",
   "prefilledMessage": "Hi! I'm interested in getting a flooring quote."
+},
+"whyUs": {
+  "title": "Why Homeowners Choose Suarez Discount Flooring",
+  "points": {
+    "transparentPricing": {
+      "title": "No Hidden Fees",
+      "description": "Clear, upfront estimates before any work begins."
+    },
+    "fastTurnaround": {
+      "title": "Efficient Installation",
+      "description": "Most jobs completed in 1–2 days."
+    },
+    "experiencedCraftsmen": {
+      "title": "Expert Installers",
+      "description": "Decades of combined hands-on experience."
+    },
+    "cleanWorksite": {
+      "title": "Clean & Respectful",
+      "description": "We treat your home with care and leave no mess behind."
+    }
+  }
+},
+"process": {
+  "eyebrow": "How It Works",
+  "sectionTitle": "3 Simple Steps to Your New Floors",
+  "steps": [
+    { "number": "1", "title": "Request a Free Estimate", "description": "Fill out the form or give us a call." },
+    { "number": "2", "title": "In-Home Consultation", "description": "We measure your space and help you select the best materials." },
+    { "number": "3", "title": "Expert Installation", "description": "Professional, clean, and fast installation built to last." }
+  ]
+},
+"serviceArea": {
+  "eyebrow": "Local Coverage",
+  "title": "Areas We Serve",
+  "subtitle": "Providing top-quality flooring services across [City/Region Name] and surrounding areas.",
+  "citiesList": ["City 1", "City 2", "City 3", "County Name"]
+},
+"faq": {
+  "eyebrow": "Common Questions",
+  "sectionTitle": "Frequently Asked Questions",
+  "items": [
+    { "question": "Do I need to buy the materials myself?", "answer": "We can source materials for you at discount prices or install what you've already purchased." },
+    { "question": "How long does installation typically take?", "answer": "Most residential projects are completed within 1 to 2 days depending on square footage." },
+    { "question": "Are your estimates really free?", "answer": "Yes, 100% free with no obligation to commit." },
+    { "question": "Do you move furniture or tear out old floors?", "answer": "Yes, we handle old floor removal, disposal, and furniture moving upon request." }
+  ]
+},
+"trustBadges": {
+  "familyOwned": "Locally & Family Owned",
+  "warranty": "Satisfaction & Craftsmanship Guaranteed",
+  "freeMeasurement": "Free In-Home Measurement"
 }
 }
