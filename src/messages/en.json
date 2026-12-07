@@ -1,10 +1,10 @@
 {
-"topbar": {
-  "home": "Home",
-  "services": "Services",
-  "gallery": "Gallery",
-  "cta": "Free Quote"
-},
+  "topbar": {
+    "home": "Home",
+    "services": "Services",
+    "gallery": "Gallery",
+    "cta": "Free Quote"
+  },
   "hero": {
     "eyebrow": "Licensed & Insured Flooring Experts",
     "title": "Top Quality Flooring Installation at Discount Prices",
@@ -19,10 +19,10 @@
       "carpet": "Carpet"
     }
   },
-"quoteModal": {
-  "title": "Get a Free Estimate",
-  "subtitle": "Fill out the form and our team will get back to you shortly."
-},
+  "quoteModal": {
+    "title": "Get a Free Estimate",
+    "subtitle": "Fill out the form and our team will get back to you shortly."
+  },
   "services": {
     "sectionTitle": "Our Services",
     "sectionSubtitle": "From installation to restoration, we handle every step of your flooring project.",
@@ -159,148 +159,179 @@
     }
   },
   "work": {
-  "eyebrow": "See Our Results",
-  "sectionTitle": "Our Work",
-  "sectionSubtitle": "Real photos and videos from projects we've completed for homeowners like you.",
-  "photosLabel": "Photos",
-  "reelsLabel": "Reels",
-  "viewAllCta": "View Full Gallery"
-},
-"latestPosts": {
-  "eyebrow": "Stay Connected",
-  "sectionTitle": "Latest Posts",
-  "sectionSubtitle": "Follow our recent updates and projects straight from Facebook.",
-  "followCta": "Follow Us on Facebook"
-},
-"gallery": {
-  "pageTitle": "Our Work",
-  "pageSubtitle": "Browse our full portfolio of completed flooring projects.",
-  "photosTab": "Photos",
-  "reelsTab": "Reels"
-},
-"footer": {
-  "tagline": "Quality flooring installation and repair at prices that make sense. Family-owned, locally trusted.",
-  "quickLinksTitle": "Quick Links",
-  "home": "Home",
-  "services": "Services",
-  "gallery": "Gallery",
-  "getQuote": "Get a Free Quote",
-  "hoursTitle": "Business Hours",
-  "weekdays": "Mon – Fri",
-  "saturday": "Saturday",
-  "sunday": "Sunday",
-  "closed": "Closed",
-  "contactTitle": "Contact",
-  "rightsReserved": "All rights reserved.",
-  "madeWith": "Flooring done right."
-},
-"quoteForm": {
-  "fullName": "Full Name",
-  "fullNamePlaceholder": "John Doe",
-  "phone": "Phone Number",
-  "phonePlaceholder": "(555) 000-0000",
-  "email": "Email Address",
-  "emailPlaceholder": "john@example.com",
-  "service": "Service Needed",
-  "serviceOptions": {
-    "hardwood": "Hardwood Flooring",
-    "lvp": "LVP / Vinyl",
-    "carpet": "Carpet Installation",
-    "repair": "Floor Repair"
+    "eyebrow": "See Our Results",
+    "sectionTitle": "Our Work",
+    "sectionSubtitle": "Real photos and videos from projects we've completed for homeowners like you.",
+    "photosLabel": "Photos",
+    "reelsLabel": "Reels",
+    "viewAllCta": "View Full Gallery"
   },
-  "message": "Project Details / Message",
-  "messagePlaceholder": "Tell us about your project: area, estimated timeline, or questions...",
-  "submit": "Send Quote Request",
-  "submitting": "Sending...",
-  "successTitle": "Request Sent!",
-  "successMessage": "Thanks for reaching out. We'll get back to you within 24 hours.",
-  "sendAnother": "Send another request",
-  "errorMessage": "Something went wrong. Please try again or call us directly.",
-  "errors": {
-    "fullName": "Please enter your full name.",
-    "phone": "Please enter a valid phone number.",
-    "email": "Please enter a valid email address."
-  }
-},
-"quoteSection": {
-  "eyebrow": "Ready to Upgrade Your Floors?",
-  "title": "Request Your Free In-Home Estimate",
-  "subtitle": "Get in touch with Suarez Discount Flooring today and let us bring high quality to your home at unbeatable prices.",
-  "badges": {
-    "licensed": "Licensed & Insured",
-    "fastResponse": "24-Hour Response",
-    "freeConsult": "Free Consultation"
-  },
-  "preferCall": "Prefer to talk now? Call us at"
-},
-"whatsapp": {
-  "ariaLabel": "Chat with us on WhatsApp",
-  "tooltip": "Chat with us!",
-  "prefilledMessage": "Hi! I'm interested in getting a flooring quote."
-},
-"whyUs": {
-  "title": "Why Homeowners Choose Suarez Discount Flooring",
-  "points": {
-    "transparentPricing": {
-      "title": "No Hidden Fees",
-      "description": "Clear, upfront estimates before any work begins."
-    },
-    "fastTurnaround": {
-      "title": "Efficient Installation",
-      "description": "Most jobs completed in 1–2 days."
-    },
-    "experiencedCraftsmen": {
-      "title": "Expert Installers",
-      "description": "Decades of combined hands-on experience."
-    },
-    "cleanWorksite": {
-      "title": "Clean & Respectful",
-      "description": "We treat your home with care and leave no mess behind."
-    }
-  }
-},
-"process": {
-  "eyebrow": "How It Works",
-  "sectionTitle": "3 Simple Steps to Your New Floors",
-  "steps": [
-    { "number": "1", "title": "Request a Free Estimate", "description": "Fill out the form or give us a call." },
-    { "number": "2", "title": "In-Home Consultation", "description": "We measure your space and help you select the best materials." },
-    { "number": "3", "title": "Expert Installation", "description": "Professional, clean, and fast installation built to last." }
-  ]
-},
-"serviceArea": {
-  "eyebrow": "Local Coverage",
-  "title": "Areas We Serve",
-  "subtitle": "Providing top-quality flooring services across [City/Region Name] and surrounding areas.",
-  "citiesList": ["City 1", "City 2", "City 3", "County Name"]
-},
-"faq": {
-  "eyebrow": "Common Questions",
-  "sectionTitle": "Frequently Asked Questions",
-  "items": [
-    { "question": "Do I need to buy the materials myself?", "answer": "We can source materials for you at discount prices or install what you've already purchased." },
-    { "question": "How long does installation typically take?", "answer": "Most residential projects are completed within 1 to 2 days depending on square footage." },
-    { "question": "Are your estimates really free?", "answer": "Yes, 100% free with no obligation to commit." },
-    { "question": "Do you move furniture or tear out old floors?", "answer": "Yes, we handle old floor removal, disposal, and furniture moving upon request." }
-  ]
-},
-"trustBadges": {
-  "familyOwned": "Locally & Family Owned",
-  "warranty": "Satisfaction & Craftsmanship Guaranteed",
-  "freeMeasurement": "Free In-Home Measurement"
-},
-"seo": {
-  "home": {
-    "title": "Flooring Installation in {state} | Hardwood, LVP & Carpet | Suarez Discount Flooring",
-    "description": "Licensed & insured flooring contractor serving {state}. Hardwood, LVP, tile and carpet installation, repair and refinishing at discount prices. Get a free in-home estimate."
-  },
-  "services": {
-    "title": "Flooring Services in {state} | Installation, Repair & Maintenance",
-    "description": "Hardwood, tile, vinyl, carpet and industrial flooring installation, repair, restoration and maintenance across {state}. See all our services and request a free quote."
+  "latestPosts": {
+    "eyebrow": "Stay Connected",
+    "sectionTitle": "Latest Posts",
+    "sectionSubtitle": "Follow our recent updates and projects straight from Facebook.",
+    "followCta": "Follow Us on Facebook"
   },
   "gallery": {
-    "title": "Flooring Projects Gallery | Suarez Discount Flooring",
-    "description": "Browse photos and videos of our completed hardwood, LVP, tile and carpet installations in {state}."
+    "pageTitle": "Our Work",
+    "pageSubtitle": "Browse our full portfolio of completed flooring projects.",
+    "photosTab": "Photos",
+    "reelsTab": "Reels"
+  },
+  "footer": {
+    "tagline": "Quality flooring installation and repair at prices that make sense. Family-owned, locally trusted.",
+    "quickLinksTitle": "Quick Links",
+    "home": "Home",
+    "services": "Services",
+    "gallery": "Gallery",
+    "getQuote": "Get a Free Quote",
+    "hoursTitle": "Business Hours",
+    "weekdays": "Mon – Fri",
+    "saturday": "Saturday",
+    "sunday": "Sunday",
+    "closed": "Closed",
+    "contactTitle": "Contact",
+    "rightsReserved": "All rights reserved.",
+    "madeWith": "Flooring done right."
+  },
+  "quoteForm": {
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "John Doe",
+    "phone": "Phone Number",
+    "phonePlaceholder": "(555) 000-0000",
+    "email": "Email Address",
+    "emailPlaceholder": "john@example.com",
+    "service": "Service Needed",
+    "serviceOptions": {
+      "hardwood": "Hardwood Flooring",
+      "lvp": "LVP / Vinyl",
+      "carpet": "Carpet Installation",
+      "repair": "Floor Repair"
+    },
+    "message": "Project Details / Message",
+    "messagePlaceholder": "Tell us about your project: area, estimated timeline, or questions...",
+    "submit": "Send Quote Request",
+    "submitting": "Sending...",
+    "successTitle": "Request Sent!",
+    "successMessage": "Thanks for reaching out. We'll get back to you within 24 hours.",
+    "sendAnother": "Send another request",
+    "errorMessage": "Something went wrong. Please try again or call us directly.",
+    "errors": {
+      "fullName": "Please enter your full name.",
+      "phone": "Please enter a valid phone number.",
+      "email": "Please enter a valid email address."
+    }
+  },
+  "quoteSection": {
+    "eyebrow": "Ready to Upgrade Your Floors?",
+    "title": "Request Your Free In-Home Estimate",
+    "subtitle": "Get in touch with Suarez Discount Flooring today and let us bring high quality to your home at unbeatable prices.",
+    "badges": {
+      "licensed": "Licensed & Insured",
+      "fastResponse": "24-Hour Response",
+      "freeConsult": "Free Consultation"
+    },
+    "preferCall": "Prefer to talk now? Call us at"
+  },
+  "whatsapp": {
+    "ariaLabel": "Chat with us on WhatsApp",
+    "tooltip": "Chat with us!",
+    "prefilledMessage": "Hi! I'm interested in getting a flooring quote."
+  },
+  "whyUs": {
+    "title": "Why Homeowners Choose Suarez Discount Flooring",
+    "points": {
+      "transparentPricing": {
+        "title": "No Hidden Fees",
+        "description": "Clear, upfront estimates before any work begins."
+      },
+      "fastTurnaround": {
+        "title": "Efficient Installation",
+        "description": "Most jobs completed in 1–2 days."
+      },
+      "experiencedCraftsmen": {
+        "title": "Expert Installers",
+        "description": "Decades of combined hands-on experience."
+      },
+      "cleanWorksite": {
+        "title": "Clean & Respectful",
+        "description": "We treat your home with care and leave no mess behind."
+      }
+    }
+  },
+  "process": {
+    "eyebrow": "How It Works",
+    "sectionTitle": "3 Simple Steps to Your New Floors",
+    "steps": [
+      {
+        "number": "1",
+        "title": "Request a Free Estimate",
+        "description": "Fill out the form or give us a call."
+      },
+      {
+        "number": "2",
+        "title": "In-Home Consultation",
+        "description": "We measure your space and help you select the best materials."
+      },
+      {
+        "number": "3",
+        "title": "Expert Installation",
+        "description": "Professional, clean, and fast installation built to last."
+      }
+    ]
+  },
+  "serviceArea": {
+    "eyebrow": "Local Coverage",
+    "title": "Areas We Serve",
+    "subtitle": "Providing top-quality flooring services across Holyoke and Western Massachusetts.",
+    "citiesList": [
+      "Holyoke",
+      "Springfield",
+      "Chicopee",
+      "Westfield",
+      "Northampton",
+      "South Hadley"
+    ]
+  },
+  "faq": {
+    "eyebrow": "Common Questions",
+    "sectionTitle": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "Do I need to buy the materials myself?",
+        "answer": "We can source materials for you at discount prices or install what you've already purchased."
+      },
+      {
+        "question": "How long does installation typically take?",
+        "answer": "Most residential projects are completed within 1 to 2 days depending on square footage."
+      },
+      {
+        "question": "Are your estimates really free?",
+        "answer": "Yes, 100% free with no obligation to commit."
+      },
+      {
+        "question": "Do you move furniture or tear out old floors?",
+        "answer": "Yes, we handle old floor removal, disposal, and furniture moving upon request."
+      }
+    ]
+  },
+  "trustBadges": {
+    "familyOwned": "Locally & Family Owned",
+    "warranty": "Satisfaction & Craftsmanship Guaranteed",
+    "freeMeasurement": "Free In-Home Measurement"
+  },
+  "seo": {
+    "home": {
+      "title": "Flooring Installation in {state} | Hardwood, LVP & Carpet | Suarez Discount Flooring",
+      "description": "Licensed & insured flooring contractor serving {state}. Hardwood, LVP, tile and carpet installation, repair and refinishing at discount prices. Get a free in-home estimate."
+    },
+    "services": {
+      "title": "Flooring Services in {state} | Installation, Repair & Maintenance",
+      "description": "Hardwood, tile, vinyl, carpet and industrial flooring installation, repair, restoration and maintenance across {state}. See all our services and request a free quote."
+    },
+    "gallery": {
+      "title": "Flooring Projects Gallery | Suarez Discount Flooring",
+      "description": "Browse photos and videos of our completed hardwood, LVP, tile and carpet installations in {state}."
+    }
   }
-}
 }

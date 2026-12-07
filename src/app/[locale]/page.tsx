@@ -39,7 +39,10 @@ export default async function HomePage({ params }: Props) {
     logo: `${SITE.url}/images/logo.png`,
     telephone: CONTACT.phone,
     email: CONTACT.email,
-    areaServed: { '@type': 'State', name: SITE.state },
+    areaServed: [
+      { '@type': 'State', name: SITE.state },
+      { '@type': 'City', name: SITE.city },
+    ],
     sameAs: [CONTACT.facebookUrl, CONTACT.instagramUrl],
   };
 
