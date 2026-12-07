@@ -1,10 +1,18 @@
-// src/app/[locale]/services/page.tsx
-export const runtime = 'edge';
-import { getTranslations } from 'next-intl/server';
+import { setRequestLocale, getTranslations } from 'next-intl/server';
+import { buildMetadata } from '@/shared/seo/buildMetadata';
 import { CATEGORY_ORDER, CATEGORY_ITEMS, CATEGORY_META } from '@/features/services/config';
 import ServiceCard from '@/features/services/components/ServiceCard';
 
-export default async function ServicesPage() {
+type Props = { params: Promise<{ locale: string }> };
+
+export async function generateMetadata({ params }: Props) {
+  const { locale } = await params;
+  return buildMetadata({ locale, path: '/services', page: 'services' });
+}
+
+export default async function ServicesPage({ params }: Props) {
+  const { locale } = await params;
+  setRequestLocale(locale);
   const t = await getTranslations('services');
 
   return (

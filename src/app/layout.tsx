@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { getLocale } from "next-intl/server";
+import { SITE } from "@/shared/config/site";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -14,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Suarez Discount Flooring | Hardwood, LVP & Carpet Installation",
-  description: "High-quality flooring installation services at discount prices. Specialist in Hardwood, Luxury Vinyl Plank (LVP), and Carpet.",
+  metadataBase: new URL(SITE.url),
+  applicationName: SITE.name,
   icons: {
     icon: [
       { url: "/favicon.svg", type: "image/svg+xml" },
@@ -23,9 +24,7 @@ export const metadata: Metadata = {
       { url: "/favicon.ico" },
     ],
     shortcut: "/favicon.ico",
-    apple: [
-      { url: "/apple-touch-icon.png", sizes: "180x180" },
-    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
   },
   manifest: "/site.webmanifest",
 };

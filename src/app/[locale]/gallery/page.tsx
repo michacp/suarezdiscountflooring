@@ -1,9 +1,17 @@
-// src/app/[locale]/gallery/page.tsx
-export const runtime = 'edge';
-import { getTranslations } from 'next-intl/server';
+import { setRequestLocale, getTranslations } from 'next-intl/server';
+import { buildMetadata } from '@/shared/seo/buildMetadata';
 import GalleryTabs from '@/features/gallery/components/GalleryTabs';
 
-export default async function GalleryPage() {
+type Props = { params: Promise<{ locale: string }> };
+
+export async function generateMetadata({ params }: Props) {
+  const { locale } = await params;
+  return buildMetadata({ locale, path: '/gallery', page: 'gallery' });
+}
+
+export default async function GalleryPage({ params }: Props) {
+  const { locale } = await params;
+  setRequestLocale(locale);
   const t = await getTranslations('gallery');
 
   return (

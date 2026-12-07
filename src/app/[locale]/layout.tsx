@@ -1,6 +1,6 @@
 // src/app/[locale]/layout.tsx
-import { NextIntlClientProvider } from 'next-intl';
-import { getMessages } from 'next-intl/server';
+import { hasLocale, NextIntlClientProvider } from 'next-intl';
+import { getMessages, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import Topbar from '@/components/layout/Topbar';
@@ -21,8 +21,9 @@ export default async function LocaleLayout({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  if (!routing.locales.includes(locale as any)) notFound();
+  if (!hasLocale(routing.locales, locale)) notFound();
 
+  setRequestLocale(locale);
   const messages = await getMessages();
 
   return (

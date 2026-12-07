@@ -201,16 +201,26 @@
   "phonePlaceholder": "(555) 000-0000",
   "email": "Email Address",
   "emailPlaceholder": "john@example.com",
-  "service": "Service Required",
+  "service": "Service Needed",
   "serviceOptions": {
     "hardwood": "Hardwood Flooring",
-    "lvp": "LVP / Vinyl Plank",
+    "lvp": "LVP / Vinyl",
     "carpet": "Carpet Installation",
-    "repair": "Flooring Repair"
+    "repair": "Floor Repair"
   },
   "message": "Project Details / Message",
-  "messagePlaceholder": "Tell us about your project area, timing, or questions...",
-  "submit": "Submit Quote Request"
+  "messagePlaceholder": "Tell us about your project: area, estimated timeline, or questions...",
+  "submit": "Send Quote Request",
+  "submitting": "Sending...",
+  "successTitle": "Request Sent!",
+  "successMessage": "Thanks for reaching out. We'll get back to you within 24 hours.",
+  "sendAnother": "Send another request",
+  "errorMessage": "Something went wrong. Please try again or call us directly.",
+  "errors": {
+    "fullName": "Please enter your full name.",
+    "phone": "Please enter a valid phone number.",
+    "email": "Please enter a valid email address."
+  }
 },
 "quoteSection": {
   "eyebrow": "Ready to Upgrade Your Floors?",
@@ -278,5 +288,19 @@
   "familyOwned": "Locally & Family Owned",
   "warranty": "Satisfaction & Craftsmanship Guaranteed",
   "freeMeasurement": "Free In-Home Measurement"
+},
+"seo": {
+  "home": {
+    "title": "Flooring Installation in {state} | Hardwood, LVP & Carpet | Suarez Discount Flooring",
+    "description": "Licensed & insured flooring contractor serving {state}. Hardwood, LVP, tile and carpet installation, repair and refinishing at discount prices. Get a free in-home estimate."
+  },
+  "services": {
+    "title": "Flooring Services in {state} | Installation, Repair & Maintenance",
+    "description": "Hardwood, tile, vinyl, carpet and industrial flooring installation, repair, restoration and maintenance across {state}. See all our services and request a free quote."
+  },
+  "gallery": {
+    "title": "Flooring Projects Gallery | Suarez Discount Flooring",
+    "description": "Browse photos and videos of our completed hardwood, LVP, tile and carpet installations in {state}."
+  }
 }
 }

@@ -39,7 +39,17 @@
   },
   "message": "Detalles del Proyecto / Mensaje",
   "messagePlaceholder": "Cuéntanos sobre tu proyecto: área, tiempo estimado o preguntas...",
-  "submit": "Enviar Solicitud de Cotización"
+  "submit": "Enviar Solicitud de Cotización",
+  "submitting": "Enviando...",
+  "successTitle": "¡Solicitud Enviada!",
+  "successMessage": "Gracias por contactarnos. Te responderemos dentro de las próximas 24 horas.",
+  "sendAnother": "Enviar otra solicitud",
+  "errorMessage": "Algo salió mal. Por favor intenta de nuevo o llámanos directamente.",
+  "errors": {
+    "fullName": "Por favor ingresa tu nombre completo.",
+    "phone": "Ingresa un número de teléfono válido.",
+    "email": "Ingresa un correo electrónico válido."
+  }
 },
 "quoteSection": {
   "eyebrow": "¿Listo para Renovar tus Pisos?",
@@ -301,5 +311,19 @@
   "familyOwned": "Negocio Local y Familiar",
   "warranty": "Satisfacción y Calidad Garantizadas",
   "freeMeasurement": "Medición Gratuita a Domicilio"
+},
+"seo": {
+  "home": {
+    "title": "Instalación de Pisos en {state} | Madera, LVP y Alfombra | Suarez Discount Flooring",
+    "description": "Contratista de pisos con licencia y seguro en {state}. Instalación, reparación y pulido de pisos de madera, LVP, cerámica y alfombra a precios de descuento. Cotización gratis a domicilio."
+  },
+  "services": {
+    "title": "Servicios de Pisos en {state} | Instalación, Reparación y Mantenimiento",
+    "description": "Instalación, reparación, restauración y mantenimiento de pisos de madera, cerámica, vinilo, alfombra e industriales en {state}. Solicita tu cotización gratis."
+  },
+  "gallery": {
+    "title": "Galería de Proyectos de Pisos | Suarez Discount Flooring",
+    "description": "Fotos y videos de nuestras instalaciones de pisos de madera, LVP, cerámica y alfombra en {state}."
+  }
 }
 }
